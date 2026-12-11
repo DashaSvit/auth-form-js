@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true">
+    <span class="flake">❄</span>
+    <span class="flake">❅</span>
+    <span class="flake">❆</span>
+    <span class="flake">❄</span>
+    <span class="flake">❅</span>
+    <span class="flake">❆</span>
+    <span class="flake">❄</span>
+    <span class="flake">❅</span>
+    <span class="flake">❆</span>
+    <span class="flake">❄</span>
+    <span class="flake">❅</span>
+    <span class="flake">❆</span>
+  </div>
+  <header><span class="brand">Account</span></header>
+  <main>
+    <section class="card" aria-labelledby="title">
+      <h1 id="title">Sign in</h1>
+      <button class="social" id="google" type="button">Continue with Google</button>
+      <button class="social" id="apple" type="button">Sign in with Apple</button>
+      <div class="separator"><span>or</span></div>
+      <form id="login-form" novalidate>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Email" autocomplete="username" required aria-describedby="message">
+        <label for="password">Password</label>
+        <div class="password-row">
+          <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" required minlength="8" aria-describedby="message">
+          <button id="show" class="link show" type="button" aria-pressed="false">Show</button>
+        </div>
+        <button id="forgot" class="link forgot" type="button">Forgot password?</button>
+        <label class="remember"><input id="remember" type="checkbox" name="remember"> Keep me signed in</label>
+        <button id="submit" class="primary" type="submit">Sign in</button>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+
+    </section>
+    <p class="join">New here? <button id="join" class="link" type="button">Join now</button></p>
+  </main>
+  <footer><span>Account</span><button id="help" class="link" type="button">Help</button><button id="privacy" class="link" type="button">Privacy</button></footer>
+  <script src="script.js"></script>
+</body>
+</html>
